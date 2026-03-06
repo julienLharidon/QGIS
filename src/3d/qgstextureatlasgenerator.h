@@ -108,8 +108,7 @@ class _3D_EXPORT QgsTextureAtlas
 
 #ifdef SIP_RUN
     int __len__() const;
-    % Docstring
-        Returns the number of textures in the atlas.
+    % Docstring Returns the number of textures in the atlas.
       % End
         //%MethodCode
         sipRes
@@ -118,8 +117,7 @@ class _3D_EXPORT QgsTextureAtlas
 #endif
 
   private:
-    std::vector< QgsTextureRect >
-      mRects;
+    std::vector< QgsTextureRect > mRects;
     QSize mAtlasSize;
 
     friend class QgsTextureAtlasGenerator;

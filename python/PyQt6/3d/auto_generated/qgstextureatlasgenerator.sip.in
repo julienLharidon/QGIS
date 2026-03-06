@@ -90,8 +90,7 @@ Returns the number of textures in the atlas.
 %End
 
     Py_ssize_t __len__() const;
-%Docstring
-        Returns the number of textures in the atlas.
+%Docstring Returns the number of textures in the atlas.
 %End
 %MethodCode
         sipRes = sipCpp->count();
